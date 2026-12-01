@@ -6,8 +6,7 @@
 <title>سياسة الخصوصية | Nesta Automation</title>
 <meta name="description" content="سياسة الخصوصية لخدمات Nesta Automation وتطبيق Hisham Automation - Privacy Policy for Nesta Automation and the Hisham Automation app">
 <link rel="canonical" href="https://shekonesta94.github.io/privacy.html">
-<meta name="theme-color" content="#F3F1EE" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#111215" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F5F1E8">
 <meta property="og:type" content="website">
 <meta property="og:title" content="سياسة الخصوصية | Nesta Automation">
 <meta property="og:description" content="سياسة الخصوصية لخدمات Nesta Automation وتطبيق Hisham Automation - Privacy Policy for Nesta Automation and the Hisham Automation app">
@@ -20,11 +19,11 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=Handjet:wght@400;500;600;700&display=swap">
 <style>
 :root{
-  --paper:#F3F1EE; --paper-2:#E9E4DF; --card:#FFFFFF; --line:#DDD5CE;
-  --ink:#221C1F; --ink-2:#675C60;
-  --board:#231D22; --board-2:#2F282E; --board-3:#3C343B; --board-line:#463D44; --board-ink:#F6F1EE; --board-mut:#BBAFB4;
-  --amber:#EC7A4E; --amber-deep:#A8431C; --amber-soft:color-mix(in srgb,var(--amber) 16%,transparent);
-  --clay:#E9B9A6; --on-accent:#2A1208; --shadow:#2A1410; --wire:#5E5258; --busy:#54484F;
+  --paper:#F5F1E8; --paper-2:#EBE5D6; --card:#FFFFFF; --line:#DED6C4;
+  --ink:#0F1B33; --ink-2:#4E5A70;
+  --board:#0F1B33; --board-2:#203259; --board-3:#2C426F; --board-line:#3F5585; --board-ink:#F5F1E8; --board-mut:#B6C0D3;
+  --amber:#FFC83D; --amber-deep:#0A6E4A; --mint:#5BE0A8; --on-mint:#0F1B33; --amber-soft:color-mix(in srgb,var(--amber) 16%,transparent);
+  --clay:#F6DE9C; --on-accent:#0F1B33; --shadow:#0F1B33; --wire:#4A5876; --busy:#3E4C68;
   --f-text:"Alexandria","Segoe UI",Tahoma,sans-serif;
   --f-num:"Handjet","Alexandria",ui-monospace,monospace;
   --gl:max(16px,env(safe-area-inset-left,0px)); --gr:max(16px,env(safe-area-inset-right,0px));
@@ -32,20 +31,15 @@
   --ease:cubic-bezier(.16,1,.3,1);
   --r:24px;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --paper:#111215; --paper-2:#191B1F; --card:#1F2126; --line:#2E3138; --ink:#EEF0F3; --ink-2:#A4A9B3;
-  --board:#08090B; --board-2:#16181C; --board-3:#21242A; --board-line:#30343C; --board-ink:#EEF0F3; --board-mut:#A4A9B3;
-  --amber:#FF7A66; --amber-deep:#FF8A78; --clay:#5C2E2A; --on-accent:#2A0F0B; --shadow:#000000; --wire:#4C515B; --busy:#3B3F47; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --paper:#111215; --paper-2:#191B1F; --card:#1F2126; --line:#2E3138; --ink:#EEF0F3; --ink-2:#A4A9B3;
-  --board:#08090B; --board-2:#16181C; --board-3:#21242A; --board-line:#30343C; --board-ink:#EEF0F3; --board-mut:#A4A9B3;
-  --amber:#FF7A66; --amber-deep:#FF8A78; --clay:#5C2E2A; --on-accent:#2A0F0B; --shadow:#000000; --wire:#4C515B; --busy:#3B3F47; color-scheme:dark}
+  --paper:#0A1324; --paper-2:#243659; --card:#18284A; --line:#30436B; --ink:#EEF2F7; --ink-2:#B0BBD0;
+  --board:#132241; --board-2:#213459; --board-3:#2E4571; --board-line:#3E5687; --board-ink:#EEF2F7; --board-mut:#B6C0D3;
+  --amber:#FFC83D; --amber-deep:#6BE8B4; --mint:#5BE0A8; --on-mint:#0F1B33; --clay:#3A3418; --on-accent:#0F1B33; --shadow:#000000; --wire:#3E4C68; --busy:#2F3C56; color-scheme:dark}
 .mode{display:grid;place-items:center;width:42px;height:40px;border-radius:10px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s}
 .mode:hover{border-color:var(--ink-2);background:var(--paper-2)}
 .mode .ico{width:19px;height:19px}
 .mode .i-sun{display:none}
 :root[data-theme="dark"] .mode .i-sun{display:block}:root[data-theme="dark"] .mode .i-moon{display:none}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mode .i-sun{display:block}:root:not([data-theme="light"]) .mode .i-moon{display:none}}
 
 html.skinning *,html.skinning *::before,html.skinning *::after{transition:background-color .5s ease,color .5s ease,border-color .5s ease!important}
 @property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
@@ -69,7 +63,8 @@ img{max-width:100%;display:block}
 .head .wrap{display:flex;align-items:center;gap:24px;min-height:68px}
 .progress{position:absolute;inset-inline:0;bottom:-1px;height:2px;background:var(--amber);transform-origin:right;transform:scaleX(var(--sp,0));box-shadow:0 0 10px color-mix(in srgb,var(--amber) 70%,transparent)}
 html[dir="ltr"] .progress{transform-origin:left}
-.brand{display:flex;align-items:center;gap:11px;text-decoration:none}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none}
+html[dir="rtl"] .brand b,html[dir="rtl"] .brand small{text-align:right}
 .brand img{width:40px;height:40px;border-radius:10px;box-shadow:0 2px 8px color-mix(in srgb,var(--shadow) 20%,transparent)}
 .brand b{display:block;font-size:1.25rem;font-weight:600;line-height:1;direction:ltr}
 .brand small{display:block;font-size:.58rem;letter-spacing:.2em;color:var(--ink-2);margin-top:4px;direction:ltr}
@@ -80,7 +75,7 @@ html[dir="ltr"] .progress{transform-origin:left}
 .tools{display:flex;align-items:center;gap:10px}
 .lang{font:500 .85rem var(--f-text);background:none;border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:7px 12px;cursor:pointer;min-height:40px;min-width:44px;transition:border-color .2s}
 .lang:hover{border-color:var(--ink-2)}
-.btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font:600 .9rem var(--f-text);border-radius:11px;padding:9px 16px;min-height:40px;border:0;background:var(--amber);color:var(--on-accent);box-shadow:0 8px 22px -10px color-mix(in srgb,var(--amber-deep) 70%,transparent)}
+.btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font:600 .9rem var(--f-text);border-radius:11px;padding:9px 16px;min-height:40px;border:0;background:var(--amber);color:var(--on-accent);box-shadow:0 8px 22px -10px color-mix(in srgb,var(--amber) 55%,var(--shadow))}
 .btn::after{content:"";position:absolute;inset:-2px;z-index:-1;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(-120%);animation:sheen 4.5s var(--ease) infinite}
 @keyframes sheen{0%,55%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
 /* title band (card -> full bleed) */
@@ -135,6 +130,14 @@ html[dir="ltr"] .progress{transform-origin:left}
 @media (max-width:960px){.nav{display:none}.tools{margin-inline-start:auto}.doc{grid-template-columns:1fr}.toc{position:static;max-height:none;flex-direction:row;flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}.toc p{display:none}.toc a{white-space:nowrap;border-inline-start:0;background:var(--paper-2)}.toc a.on{border-inline-start:0;background:var(--amber);color:var(--on-accent)}}
 @media (max-width:700px){body{font-size:16px}.head .wrap{gap:12px}.head .brand small{display:none}.head .btn{padding:8px 12px;font-size:.85rem}.foot-top{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* ---------- brand blend, same two moods as the homepage hero ----------
+   Day: morning card. Mint wash, yellow sun glow, navy title. Night: the Flow post. Navy card, mint glow rising from the bottom. */
+.board{--board:color-mix(in srgb,var(--mint) 24%,var(--paper)); --board-ink:var(--ink); --board-mut:var(--ink-2); --board-line:color-mix(in srgb,var(--mint) 40%,var(--line))}
+.board::before{background:radial-gradient(720px 320px at 90% -25%,color-mix(in srgb,var(--amber) 34%,transparent),transparent 70%),radial-gradient(640px 300px at 8% 130%,color-mix(in srgb,var(--mint) 50%,transparent),transparent 70%)}
+:root[data-theme="dark"] .board{--board:#0F1B33; --board-ink:#F5F1E8; --board-mut:#B9C2D3; --board-line:#3A5082}
+:root[data-theme="dark"] .board::before{background:radial-gradient(700px 300px at 88% -15%,color-mix(in srgb,var(--amber) 13%,transparent),transparent 70%),linear-gradient(180deg,transparent 40%,color-mix(in srgb,var(--mint) 22%,transparent) 100%)}
+.foot{background:linear-gradient(180deg,var(--paper) 0%,color-mix(in srgb,var(--mint) 22%,var(--paper)) 100%)}
+:root[data-theme="dark"] .foot{background:linear-gradient(180deg,var(--paper) 0%,color-mix(in srgb,var(--mint) 7%,var(--paper)) 100%)}
 </style>
 </head>
 <body>
@@ -158,7 +161,7 @@ html[dir="ltr"] .progress{transform-origin:left}
 <a class="skip" href="#content" data-t="skip">تخطّي للمحتوى</a>
 <header class="head">
   <div class="wrap">
-    <a class="brand" href="https://shekonesta94.github.io/" aria-label="Nesta Automation">
+    <a class="brand" href="https://shekonesta94.github.io/">
       <img src="assets/nesta-mark.jpg" alt="" width="40" height="40">
       <span><b translate="no">Nesta</b><small>AUTOMATION SERVICES</small></span>
     </a>
@@ -169,7 +172,7 @@ html[dir="ltr"] .progress{transform-origin:left}
     </nav>
     <div class="tools">
       <button class="mode" id="mode" type="button" aria-label="الوضع الغامق"><svg aria-hidden="true" class="ico i-moon"><use href="#i-moon"/></svg><svg aria-hidden="true" class="ico i-sun"><use href="#i-sun"/></svg></button>
-      <button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button>
+      <button class="lang" id="lang" type="button" aria-label="EN, Switch to English">EN</button>
       <a class="btn" href="https://wa.me/201093114446?text=%D8%AF%D9%8A%D9%85%D9%88" target="_blank" rel="noopener" data-t="cta">جرّب الديمو</a>
     </div>
   </div>
@@ -341,7 +344,7 @@ html[dir="ltr"] .progress{transform-origin:left}
   <div class="wrap">
     <div class="foot-top">
       <div class="about">
-        <a class="brand" href="https://shekonesta94.github.io/" aria-label="Nesta Automation"><img src="assets/nesta-mark.jpg" alt="" width="40" height="40" loading="lazy"><span><b translate="no">Nesta</b><small>AUTOMATION SERVICES</small></span></a>
+        <a class="brand" href="https://shekonesta94.github.io/"><img src="assets/nesta-mark.jpg" alt="" width="40" height="40" loading="lazy"><span><b translate="no">Nesta</b><small>AUTOMATION SERVICES</small></span></a>
         <p data-t="about">أتمتة الأعمال بالذكاء الاصطناعي للشركات الصغيرة والمتوسطة، في أي مكان.</p>
       </div>
       <div>
@@ -386,8 +389,8 @@ html[dir="ltr"] .progress{transform-origin:left}
       return a;
     });
   }
-  function isDark(){ var t = root.getAttribute('data-theme'); return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches; }
-  function modeLabel(){ $('mode').setAttribute('aria-label', isDark() ? T[lang].light : T[lang].dark); }
+  function isDark(){ var t = root.getAttribute('data-theme'); return t === 'dark'; }
+  function modeLabel(){ var tm = document.querySelector('meta[name="theme-color"]'); if (tm) tm.setAttribute('content', isDark() ? '#0A1324' : '#F5F1E8'); $('mode').setAttribute('aria-label', isDark() ? T[lang].light : T[lang].dark); }
   function setLang(l){
     var target = blocks.filter(function(b){ return b.getAttribute('lang') === l; })[0] || blocks[0];
     lang = target.getAttribute('lang');
@@ -402,7 +405,7 @@ html[dir="ltr"] .progress{transform-origin:left}
     $('pageDate').textContent = dp ? dp.textContent : '';
     document.title = (h1 ? h1.textContent + ' | ' : '') + 'Nesta Automation';
     $('lang').textContent = lang === 'en' ? 'ع' : 'EN';
-    $('lang').setAttribute('aria-label', lang === 'en' ? 'التحويل للعربي' : 'Switch to English');
+    $('lang').setAttribute('aria-label', lang === 'en' ? 'ع، التحويل للعربي' : 'EN, Switch to English');
     modeLabel(); buildToc(target); onScroll();
     try { localStorage.setItem('nesta-lang', lang); } catch(e){}
   }

@@ -351,9 +351,9 @@
   document.addEventListener('visibilitychange', function(){ if (document.hidden) stop(); else start(); });
 
   /* ---- light / dark ---- */
-  var modeBtn = $('mode'), osDark = window.matchMedia('(prefers-color-scheme: dark)');
-  function isDark(){ var t = root.getAttribute('data-theme'); return t ? t === 'dark' : osDark.matches; }
-  function modeLabel(){ var d = isDark(); modeBtn.setAttribute('aria-label', lang === 'en' ? (d ? 'Switch to light mode' : 'Switch to dark mode') : (d ? 'الوضع الفاتح' : 'الوضع الغامق')); }
+  var modeBtn = $('mode'), themeMeta = document.querySelector('meta[name="theme-color"]');
+  function isDark(){ var t = root.getAttribute('data-theme'); return t === 'dark'; }
+  function modeLabel(){ var d = isDark(); if (themeMeta) themeMeta.setAttribute('content', d ? '#0F1B33' : '#F5F1E8'); modeBtn.setAttribute('aria-label', lang === 'en' ? (d ? 'Switch to light mode' : 'Switch to dark mode') : (d ? 'الوضع الفاتح' : 'الوضع الغامق')); }
   try { var tm = localStorage.getItem('nesta-theme'); if (tm === 'dark' || tm === 'light') root.setAttribute('data-theme', tm); } catch(e){}
   modeBtn.addEventListener('click', function(){
     var next = isDark() ? 'light' : 'dark';
@@ -361,7 +361,6 @@
     root.setAttribute('data-theme', next); modeLabel();
     try { localStorage.setItem('nesta-theme', next); } catch(e){}
   });
-  if (osDark.addEventListener) osDark.addEventListener('change', modeLabel);
 
   /* ---- language ---- */
   var btn = $('lang');
@@ -374,7 +373,7 @@
     document.querySelectorAll('[data-i18n-aria]').forEach(function(el){ var v = dict[el.getAttribute('data-i18n-aria')]; if (v != null) el.setAttribute('aria-label', v); });
     splits.forEach(split);
     btn.textContent = l === 'en' ? 'ع' : 'EN';
-    btn.setAttribute('aria-label', l === 'en' ? 'التحويل للعربي' : 'Switch to English');
+    btn.setAttribute('aria-label', l === 'en' ? 'ع، التحويل للعربي' : 'EN, Switch to English');
     setStatic(S[si], $('oCal').classList.contains('hit') || reduce);
     drawWeekLabels(); seedPings(); drawMarquee(); alSeed(); ri = 0; drawRot();
     setupModes(); modeLabel();
