@@ -368,6 +368,7 @@
     lang = l;
     var dict = l === 'en' ? EN : AR;
     root.lang = l; root.dir = l === 'en' ? 'ltr' : 'rtl';
+    document.title = l === 'en' ? 'Nesta Automation | WhatsApp Bots & Business Automation' : 'Nesta Automation | بوتات واتساب وأتمتة الأعمال';
     document.querySelectorAll('[data-i18n]').forEach(function(el){ var v = dict[el.getAttribute('data-i18n')]; if (v != null) el.textContent = v; });
     document.querySelectorAll('[data-i18n-html]').forEach(function(el){ var v = dict[el.getAttribute('data-i18n-html')]; if (v != null) el.innerHTML = v; });
     document.querySelectorAll('[data-i18n-aria]').forEach(function(el){ var v = dict[el.getAttribute('data-i18n-aria')]; if (v != null) el.setAttribute('aria-label', v); });
