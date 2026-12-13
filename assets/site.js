@@ -58,7 +58,7 @@
     startH:'Send “demo” and talk to the bot yourself.', startP:'The bot asks about your business, tells you the right package and its price, and you see first-hand how it would talk to your customers.',
     startBtn:'Open WhatsApp and send “demo”',
     ftAbout:'AI business automation for small and mid-sized businesses, anywhere.', ft1:'Contact', ft2:'Legal', ftWa:'WhatsApp', ftFb:'Facebook',
-    terms:'Terms & Conditions', privacy:'Privacy Policy'
+    terms:'Terms & Conditions', privacy:'Privacy Policy', deletion:'Data Deletion'
   };
   var AR = {};
   document.querySelectorAll('[data-i18n]').forEach(function(el){ AR[el.getAttribute('data-i18n')] = el.textContent; });
